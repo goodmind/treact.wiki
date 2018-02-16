@@ -1,6 +1,7 @@
 # Future
 
-- https://www.bithound.io/github/goodmind/treact/development/techdebt
+- [Techdebt](https://www.bithound.io/github/goodmind/treact/development/techdebt)
+- [Updates manager](https://github.com/zerobias/telegram-mtproto/issues/20)
 - Reduce bundle size
 
 # 0.2
