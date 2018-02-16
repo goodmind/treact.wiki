@@ -12,7 +12,7 @@
 ### React & Redux
 ### Telegram
 - [ ] AST parser for TL, so we can better represent types (https://github.com/zerobias/ties or https://github.com/Termina1/tlhydra/tree/rewrite)
-- [ ] Send plain-text messages to user or group (#10)
+- [ ] [Send plain-text messages to user or group](/issues/10)
 - [ ] View media in messages: photo, video (#45)
 - [ ] Desktop notifications
 - [ ] Emoji display in all browsers (Chrome, non-OSX ones)
