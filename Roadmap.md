@@ -3,7 +3,7 @@
 - https://www.bithound.io/github/goodmind/treact/development/techdebt
 - Reduce bundle size
 
-# 0.2 (Unknown date)
+# 0.2
 ### TypeScript
 - [ ] stricter types (any any any 😋 )
    - [ ] This is impossible until ramda has better typings
@@ -22,7 +22,7 @@
 - [ ] Download documents from messages
 - [ ] Send files (photos or documents) via attach icon or drag'n'drop
 
-# 0.1 (Unknown date)
+# 0.1
 ### TypeScript
 - [x] noImplicitAny
 - [x] TL to TypeScript generator (https://github.com/goodmind/tl2typescript)
