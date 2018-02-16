@@ -23,7 +23,7 @@
 - [ ] Download documents from messages
 - [ ] Send files (photos or documents) via attach icon or drag'n'drop
 
-# 0.1
+# 0.1 (July 2017)
 ### TypeScript
 - [x] noImplicitAny
 - [x] TL to TypeScript generator (https://github.com/goodmind/tl2typescript)
